@@ -1,0 +1,126 @@
+/* ===========================
+   Selector Universal
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   Selector por etiqueta
+=========================== */
+
+body{
+    background-color:#f2f2f2;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+main{
+    width:80%;
+    margin:30px auto;
+    padding:20px;
+    background:white;
+    border:2px solid black;
+}
+
+h2{
+    margin-top:20px;
+}
+
+p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+nav{
+    margin:20px 0;
+}
+
+a{
+    text-decoration:none;
+    margin-right:15px;
+}
+
+/* ===========================
+   Selector por ID
+=========================== */
+
+#titulo{
+    text-align:center;
+    color:darkblue;
+    margin-bottom:20px;
+}
+
+/* ===========================
+   Selector por clase
+=========================== */
+
+.subtitulo{
+    color:green;
+}
+
+.subtitulo-negro{
+    background:black;
+    color:white;
+    padding:5px;
+}
+
+.lista-item{
+    color:blue;
+}
+
+.btn{
+    background-color:crimson;
+    color:white;
+    border:none;
+    width:100px;
+    height:40px;
+    margin-top:20px;
+    cursor:pointer;
+    display:inline-block;
+}
+
+/* ===========================
+   Selector descendente
+=========================== */
+
+section p{
+    color:purple;
+}
+
+/* ===========================
+   Selector hijo directo
+=========================== */
+
+section > p{
+    background-color:#d9f7ff;
+    padding:10px;
+}
+
+/* ===========================
+   Selector adyacente
+=========================== */
+
+.primera + li{
+    color:red;
+}
+
+/* ===========================
+   Selector general de hermanos
+=========================== */
+
+.primera ~ li{
+    font-weight:bold;
+}
+
+/* ===========================
+   Selector por atributo
+=========================== */
+
+a[href="index.html"]{
+    color:red;
+    font-weight:bold;
+}
+
